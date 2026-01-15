@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="sajt.css">
+        <title>otkup i prodaja telefona</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="naslov-poz">
+            <h1 class="naslov">OTKUP I PRODAJA TELEFONA</h1>
+        </div>
+        <div class="info"></div>
+        <h2 class ="iphone">Iphones:</h2>
+        <div class="pravugaonik">
+            <h1 class="phone name">Iphone 13</h1>
+            <img src="slike/iPhone-13-Free-PNG-Image.png" class="ipp13">
+            <p class="cena">390$</p>
+        </div>
+        <div class="otelefonu">
+            <h1>O TELEFONU:</h1>
+            <p class="ptel">
+               <a href="https://support.apple.com/en-us/111872" target="_blank"><span class="pho13">iPhone 13</span></a> je moderan i pouzdan pametni telefon sa snažnim <span class="dizajn">A15 Bionic procesorom</span>, kvalitetnim <span class="dizajn">Super Retina XDR ekranom</span> i odličnom dual kamerom koja pravi jasne fotografije i video zapise. Odlikuje ga elegantan dizajn, dugotrajna baterija i stabilan <span class="dizajn">iOS sistem</span>, što ga čini odličnim izborom za svakodnevnu upotrebu.
+            </p>
+        </div>
+        <script>
+    const ptel = document.querySelector('.ptel');
+
+    window.addEventListener('scroll', () => {
+        const position = ptel.getBoundingClientRect().top;
+        const screenHeight = window.innerHeight;
+
+        if (position < screenHeight - 100) {
+            ptel.classList.add('show');
+            window.removeEventListener('scroll', arguments.callee);
+        }
+    });
+</script>
+    <div class="pravugaonik2">
+        <h1 class="iph7">Iphone 7</h1>
+        <img src="slike/black-iphone-7-plus-transparent-free-WNS7Z9.png" class="imgiph7">
+        <p class="cena2">polovan-99$</p>
+        <p class="cena2">nov-129$</p>
+    </div>
+    <div>
+        <h1 class="otel2">O TELEFONU:</h1>
+    </div>
+    </body>
+</html>
